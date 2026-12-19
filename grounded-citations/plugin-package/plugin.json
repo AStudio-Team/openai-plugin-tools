@@ -52,12 +52,7 @@
         ],
         "brandColor": "#146B4D",
         "composerIcon": "./assets/icon-192.png",
-        "logo": "./assets/icon-512.png",
-        "screenshots": [
-          "./assets/screenshot-1.png",
-          "./assets/screenshot-2.png",
-          "./assets/screenshot-3.png"
-        ]
+        "logo": "./assets/icon-512.png"
       },
       "review": {
         "test_cases": {
