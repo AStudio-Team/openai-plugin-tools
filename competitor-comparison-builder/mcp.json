@@ -1,1 +1,1 @@
-{"$schema":"https://agent-plugins.org/schemas/1.0.0/mcp.schema.json","mcpServers":{"competitor-comparison-builder":{"type":"streamable-http","url":"https://www.astudio.agency/openai-plugins/competitor-comparison-builder/mcp"}}}
+{"$schema":"https://agent-plugins.org/schemas/1.0.0/mcp.schema.json","mcpServers":{"competitor-comparison-builder":{"extensions":{"com.openai":{"auth":{"type":"none"}}},"type":"streamable-http","url":"https://www.astudio.agency/openai-plugins/competitor-comparison-builder/mcp"}}}

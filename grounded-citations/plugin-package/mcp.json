@@ -1,4 +1,4 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
-  "mcpServers": { "grounded-citations": { "type": "streamable-http", "url": "https://www.astudio.agency/openai-plugins/grounded-citations/mcp" } }
+  "mcpServers": { "grounded-citations": { "extensions":{"com.openai":{"auth":{"type":"none"}}},"type":"streamable-http", "url": "https://www.astudio.agency/openai-plugins/grounded-citations/mcp" } }
 }

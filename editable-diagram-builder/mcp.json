@@ -1,4 +1,4 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
-  "mcpServers": { "editable-diagram-builder": { "type": "streamable-http", "url": "https://www.astudio.agency/openai-plugins/editable-diagram-builder/mcp" } }
+  "mcpServers": { "editable-diagram-builder": { "extensions":{"com.openai":{"auth":{"type":"none"}}},"type":"streamable-http", "url": "https://www.astudio.agency/openai-plugins/editable-diagram-builder/mcp" } }
 }
