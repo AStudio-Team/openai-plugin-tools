@@ -178,7 +178,7 @@ class ManifestAndPackageTests(unittest.TestCase):
     def test_landing_copy_version_is_consistent(self):
         package = json.loads((ROOT / "landing-page-copy-check" / "package.json").read_text())
         lock = json.loads((ROOT / "landing-page-copy-check" / "package-lock.json").read_text())
-        self.assertEqual(self.landing_copy["version"], "1.0.2")
+        self.assertEqual(self.landing_copy["version"], "1.0.3")
         self.assertEqual(package["version"], "1.0.2")
         self.assertEqual(lock["version"], "1.0.2")
         self.assertEqual(lock["packages"][""]["version"], "1.0.2")
@@ -215,7 +215,7 @@ class ManifestAndPackageTests(unittest.TestCase):
             manifest = json.loads((ROOT / product / "plugin.json").read_text())
             lock = json.loads((ROOT / product / "package-lock.json").read_text())
             self.assertEqual(package["version"], "1.1.0")
-            self.assertEqual(manifest["version"], "1.1.0")
+            self.assertEqual(manifest["version"], "1.1.1")
             self.assertEqual(lock["version"], "1.1.0")
             self.assertEqual(lock["packages"][""]["version"], "1.1.0")
             self.assertEqual(package["dependencies"]["@modelcontextprotocol/ext-apps"], "2.0.3")
@@ -308,6 +308,22 @@ class ManifestAndPackageTests(unittest.TestCase):
         privacy = (ROOT / "pdf-table-to-excel" / "public" / "privacy.html").read_text()
         for host in hosts:
             self.assertIn(host, privacy, host)
+
+
+    def test_crawler_checkpoint_token_disclosure_and_names(self):
+        for path in (ROOT / "pdf-table-to-excel" / "public" / "privacy.html", ROOT / "ai-crawler-readiness-auditor" / "public" / "privacy.html"):
+            text = path.read_text()
+            for phrase in ("signed checkpoint token", "public final URL", "random identifier", "15 minutes", "signed, not encrypted", "You can stop"):
+                self.assertIn(phrase.lower(), text.lower(), f"{path.name}: {phrase}")
+        crawler = ROOT / "ai-crawler-readiness-auditor"
+        public = (crawler / "plugin.json").read_text() + (crawler / "skills" / "ai-crawler-readiness-auditor" / "SKILL.md").read_text()
+        for name in ("ClaudeBot", "PerplexityBot", "Google-Extended", "Gemini", "Perplexity", "Anthropic"):
+            self.assertNotIn(name, public)
+
+    def test_archive_names_use_plugin_version(self):
+        source = (ROOT / "tests" / "build_archives.py").read_text()
+        self.assertIn('f"{product}-{version}-submission.zip"', source)
+        self.assertIn('["version"]', source)
 
 
 if __name__ == "__main__":

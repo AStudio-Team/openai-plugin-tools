@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "astudio-gcc-arabic-writer",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Write, rewrite and review Arabic marketing copy for the Gulf and the wider Arab world: taglines, captions, ads, product and website copy in Modern Standard Arabic, with checks that names, prices and dates stay unchanged. By ASTUDIO.",
   "author": {
     "name": "ASTUDIO",
@@ -48,11 +48,7 @@
         "supportURL": "https://www.astudio.agency/tools/support",
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
-        "defaultPrompt": [
-          "Write three Arabic campaign lines for a fragrance launch in Riyadh.",
-          "Adapt this Instagram caption for a UAE audience in Modern Standard Arabic.",
-          "Review this Arabic luxury copy and keep every name, price and date unchanged."
-        ],
+        "defaultPrompt": ["Adapt this launch headline for Saudi shoppers and preserve the fragrance name exactly.","Rewrite this invitation in formal Arabic for a UAE government audience. Keep all dates and titles.","راجع هذا النص للسوق الإماراتية مع الحفاظ على أسماء المنتجات والأسعار كما وردت."],
         "brandColor": "#322625",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -117,7 +113,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Adds a human-reviewed Arabic brief builder and interactive fidelity and lint review with explicit revision paths, while preserving complete text fallbacks and MSA-first safeguards.",
+        "release_notes": "Supplied Arabic titles, brand spellings, product codes, prices and dates are kept exactly where requested, and the tone follows the occasion and the reader. Starter prompts are more specific.",
         "translations": {
           "ar-SA": {
             "subtitle": "\u0643\u062a\u0627\u0628\u0629 \u0639\u0631\u0628\u064a\u0629 \u0644\u0623\u0633\u0648\u0627\u0642 \u0627\u0644\u062e\u0644\u064a\u062c",

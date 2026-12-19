@@ -19,3 +19,7 @@ Use an empty proof array when no proof claim is supplied.
 Check pasted copy deterministically: clear audience and outcome, CTA presence and count, headline length and clarity, form field count and friction, and popup timing. Report a score with specific fixes. Compare two or three variants only after the user sees them, then export selected copy as Markdown or HTML.
 
 Never fetch a URL, change a live site, access analytics, use dark patterns, fabricate proof, make guaranteed outcomes, or claim conversion results. Methodology is adapted from Marketing Skills for AI Agents by Corey Haines under the MIT License. No endorsement is implied.
+
+## Landing Page Copy Check result check
+
+Quote the shortest relevant passage for each major issue. Pair it with the likely reader question and a specific edit. Rank the first three changes by how directly they affect understanding of the offer, evidence and next step. Mark missing proof explicitly. Keep the suggested copy separate from the review.

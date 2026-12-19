@@ -46,3 +46,7 @@ If widgets are unavailable, list missing brief fields in a compact numbered form
 Process only intentionally submitted fields in request memory. Do not persist briefs, calendars, revisions, or exports. Do not use cookies, browser storage, fingerprinting, or analytics. Application logs may include only tool name, success or error category, latency, aggregate request and response size, and validation error code.
 
 Methodology is adapted from Marketing Skills for AI Agents by Corey Haines under the MIT License. No endorsement is implied.
+
+## Social Content Planner result check
+
+Respect the supplied cadence and asset limits. For each planned item, make the format, opening idea, asset and intended response easy to see. When reusing material across platforms, change the treatment to fit how people use each platform. Flag missing assets and repeated openings before export. Distinguish calendar dates from scheduled posts.

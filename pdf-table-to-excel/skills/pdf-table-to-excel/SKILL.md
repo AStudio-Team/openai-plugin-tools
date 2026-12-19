@@ -25,3 +25,7 @@ Use the `convert_pdf_tables_to_excel` tool when the user explicitly asks to conv
 - Formula-like PDF text is written as safe text, not executable spreadsheet formulas.
 
 If the request is unrelated to PDF table extraction, do not invoke the tool.
+
+## PDF Table to Excel result check
+
+Use the returned table and sheet counts. In the visible sample, flag obvious column shifts, repeated headers or codes that might lose leading zeros. Name the sheet and sample row when available. Keep source values unchanged and distinguish preview observations from a full reconciliation. When no selectable tables are found, explain the text requirement and ask for a searchable PDF.

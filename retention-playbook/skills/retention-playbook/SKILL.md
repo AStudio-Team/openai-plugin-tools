@@ -35,3 +35,7 @@ Every play must state trigger, audience, a brief-approved channel, message, owne
 ## Source acknowledgement
 
 Adapted from the MIT-licensed churn-prevention, onboarding-cro, and referral-program skills in Corey Haines' Marketing Skills for AI Agents. See `NOTICE` and `LICENSES/`.
+
+## Retention Playbook result check
+
+Lead with the user's stated retention problem while preserving all six required areas. For the priority play, show an observable trigger, who receives it, who should be excluded, the message and when contact stops. Specify that the sequence ends after success or opt out. Use only permitted offers and channels. Define the denominator for the proposed success metric.

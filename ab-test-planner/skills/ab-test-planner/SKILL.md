@@ -18,3 +18,7 @@ Use this skill to turn a supplied experiment brief into a practical A/B test pla
 ## Attribution
 
 This skill adapts the `ab-test-setup` and `analytics-tracking` skills from Corey Haines' marketingskills, under the MIT License. The adaptation is for A/B Test Planner by ASTUDIO.
+
+## A/B Test Planner result check
+
+Show the baseline and proposed rate side by side. For example, a relative lift of 10% from 4% means 4.4%. Distinguish visitors per variant from total visitors. Compare the calculated duration with any deadline. If traffic falls short, say so and identify which input would have to change. Keep the approved stopping rule.

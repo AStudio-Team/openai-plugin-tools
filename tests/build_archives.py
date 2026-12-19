@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import json
 import struct
 import zipfile
 from pathlib import Path
@@ -101,7 +102,8 @@ def main() -> int:
     BUILD.mkdir(exist_ok=True)
     for product, spec in PRODUCTS.items():
         source = ROOT / product / spec.get("source_subdir", "")
-        target = BUILD / spec["archive"]
+        version = json.loads((source / "plugin.json").read_text())["version"]
+        target = BUILD / f"{product}-{version}-submission.zip"
         with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as archive:
             for path in sorted(source.rglob("*")):
                 relative = path.relative_to(source)

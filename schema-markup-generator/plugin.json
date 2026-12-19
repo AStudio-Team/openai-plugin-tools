@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "schema-markup-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create and check JSON-LD schema markup for a page using facts you provide. It is for site owners, marketers, developers, and content teams. It generates and checks JSON-LD text only from facts you supply, never fetches a page, never edits a site, and gives no rich-result guarantee.",
   "author": { "name": "ASTUDIO", "url": "https://www.astudio.agency" },
   "homepage": "https://www.astudio.agency/tools/schema-markup-generator",
@@ -16,7 +16,7 @@
       "developerName": "ASTUDIO", "category": "Developer Tools",
       "capabilities": ["Guided JSON-LD fact intake", "Explicit fact confirmation", "Deterministic schema generation", "Required and recommended property checks", "JSON-LD error report", "Script tag and raw JSON export"],
       "websiteURL": "https://www.astudio.agency/tools/schema-markup-generator", "privacyPolicyURL": "https://www.astudio.agency/tools/privacy", "termsOfServiceURL": "https://www.astudio.agency/tools/terms", "supportURL": "https://www.astudio.agency/tools/support",
-      "defaultPrompt": ["Create JSON-LD for my product page from the facts I provide.", "Check this JSON-LD schema markup for missing properties and common mistakes.", "Help me prepare FAQ schema for a page without making up facts."],
+      "defaultPrompt": ["Check this Product JSON-LD against the product facts I pasted and flag anything unsupported.","Build Organization markup using only the company details visible on my page.","Review my FAQ markup for missing answers and differences from the visible text."],
       "brandColor": "#12694f", "composerIcon": "./assets/icon.png", "logo": "./assets/logo.png"
     },
     "review": {
@@ -37,6 +37,6 @@
       "commerce": false, "commerce_description": "This app does not sell products, process payments, or buy media.",
       "demo_recording_url": "https://www.astudio.agency/tools/review/schema-markup-generator-demo.mp4"
     },
-    "publication": { "release_notes": "Initial release with guided JSON-LD facts, confirmation, deterministic generation, checking, and export." }
+    "publication": { "release_notes": "The requested markup type is now matched to the visible page content, and missing required fields, optional improvements and inconsistencies are listed separately. Starter prompts are more specific." }
   }}
 }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "content-strategy-planner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan content pillars and topic clusters from text you provide. It writes and checks text only, never posts, sends, publishes, or connects to accounts or tools, and makes no result promises.",
   "author": { "name": "ASTUDIO", "url": "https://www.astudio.agency" },
   "keywords": ["content strategy plan", "blog content plan", "topic clusters", "content pillars", "SEO content plan", "editorial calendar ideas", "pillar page plan", "content plan for my website"],
@@ -18,7 +18,7 @@
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
         "supportURL": "https://www.astudio.agency/tools/support",
-        "defaultPrompt": ["Plan my content pillars.", "Create a blog content plan.", "Review my topic clusters."],
+        "defaultPrompt": ["Plan three months of articles for a small team that can publish four pieces a month.","Group these buyer questions into three content pillars and show how the pages should link.","Check my topic plan for repeated queries and months where the team would be overloaded."],
         "brandColor": "#12694f",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -40,7 +40,7 @@
         },
         "demo_recording_url": "https://www.astudio.agency/tools/review/content-strategy-planner-demo.mp4"
       },
-      "commerce": false
+      "commerce": false,"publication":{"release_notes":"Plans now give each target question one main page, show planned pieces against monthly capacity, and explain how related articles link to the hub. Starter prompts are more specific."}
     }
   }
 }

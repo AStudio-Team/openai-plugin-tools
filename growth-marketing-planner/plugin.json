@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "growth-marketing-planner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build a 30, 60 or 90-day marketing plan: confirm your goal, audience, budget and channels, compare three realistic growth strategies, pick one and export the plan. By ASTUDIO.",
   "author": {
     "name": "ASTUDIO",
@@ -47,11 +47,7 @@
         "supportURL": "https://www.astudio.agency/tools/support",
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
-        "defaultPrompt": [
-          "Build a 90-day marketing plan for my business.",
-          "Compare three marketing strategies for a product launch with a small budget.",
-          "Help me choose the right growth channels for a B2B startup."
-        ],
+        "defaultPrompt": ["Compare three ways to generate qualified enquiries in 90 days with a team of two.","Help me choose a marketing plan for a launch limited to email and partnerships.","Build a 90 day plan around our existing channels and show what to do in week one."],
         "brandColor": "#12694f",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -116,7 +112,7 @@
         "demo_recording_url": "https://www.astudio.agency/tools/review/growth-marketing-planner-demo.mp4"
       },
       "publication": {
-        "release_notes": "Initial release with a guided brief, mandatory review checkpoint, three-option comparison, visible revision, final planning, and local export."
+        "release_notes": "The three options are now compared on the same goal, resources and channel limits, with what each one leaves out. The chosen plan leads with the first week's action. Starter prompts are more specific."
       }
     }
   }

@@ -501,7 +501,7 @@ check_health https://www.astudio.agency/openai-plugins/cold-email-writer/ready c
 check_mcp https://www.astudio.agency/openai-plugins/cold-email-writer/mcp cold-email-writer open_cold_email_brief,review_cold_email_brief,approve_cold_email_brief,draft_cold_email_sequence,submit_variant_selection,export_cold_email_sequence
 check_health https://www.astudio.agency/openai-plugins/competitor-comparison-builder/health competitor-comparison-builder
 check_health https://www.astudio.agency/openai-plugins/competitor-comparison-builder/ready competitor-comparison-builder
-check_mcp https://www.astudio.agency/openai-plugins/competitor-comparison-builder/mcp competitor-comparison-builder open_comparison_brief,review_comparison_brief,approve_comparison_brief,draft_comparison_page,request_page_revision,export_comparison_page
+check_mcp https://www.astudio.agency/openai-plugins/competitor-comparison-builder/mcp competitor-comparison-builder open_comparison_brief,review_comparison_brief,approve_comparison_brief,validate_comparison_page,request_page_revision,export_comparison_page
 check_resources https://www.astudio.agency/openai-plugins/competitor-comparison-builder/mcp ui://competitor-comparison-builder/brief-builder.html,ui://competitor-comparison-builder/brief-review.html,ui://competitor-comparison-builder/copy-comparison.html,ui://competitor-comparison-builder/export-panel.html
 check_health https://www.astudio.agency/openai-plugins/sales-collateral-builder/health sales-collateral-builder
 check_health https://www.astudio.agency/openai-plugins/sales-collateral-builder/ready sales-collateral-builder

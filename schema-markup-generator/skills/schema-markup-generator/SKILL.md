@@ -43,3 +43,7 @@ Check valid JSON, `@context`, `@type`, supported required and recommended proper
 ## Export
 
 Return raw JSON and a safely escaped `<script type="application/ld+json">` snippet. Tell the user to ensure the final markup matches visible page content and remains current when that content changes.
+
+## Schema Markup Generator result check
+
+Before generating markup, match the requested type to the supplied visible page content. Separate missing required fields, optional improvements and inconsistencies. For each inconsistency, name the property and the supporting text or missing fact. Preserve supplied URLs and identifiers. Only return validated markup as ready for export.

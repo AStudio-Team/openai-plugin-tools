@@ -41,7 +41,7 @@ Add only substantiated proof and calls to action that match the reader's decisio
 1. Call `open_comparison_brief` to collect the page format, product, category, competitors, audience, differentiators, centralized facts, and prohibited claims.
 2. Call `review_comparison_brief` to normalize the supplied material and show missing source or date information. Let the user inspect the visible brief.
 3. Use `approve_comparison_brief` only after the user explicitly approves in the app. Do not infer approval.
-4. Prepare the page in the selected format, then call `draft_comparison_page` with the approved brief and signed receipt. Resolve every unsupported, untraced, disparaging, or missing-section issue.
+4. Write the page yourself in the selected format, then call `validate_comparison_page` with the approved brief and signed receipt. Resolve every unsupported, untraced, disparaging, or missing-section issue.
 5. Use `request_page_revision` only for a visible request to revise a named section, preserving the approved facts and balanced recommendations.
 6. Call `export_comparison_page` only when the approved page has no issues. Export Markdown or HTML; do not publish it.
 

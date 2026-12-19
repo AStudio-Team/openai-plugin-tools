@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "verified-buy-link",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check the exact product pages you paste: product and variant match, price, delivery country, returns and retailer identity, with evidence, before you open a buy link. Research only, no purchases. By ASTUDIO.",
   "author": {
     "name": "ASTUDIO",
@@ -45,11 +45,7 @@
         "supportURL": "https://www.astudio.agency/tools/support",
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
-        "defaultPrompt": [
-          "Check these product pages and tell me which one matches the exact model.",
-          "Compare price and return terms on these product links for UAE delivery.",
-          "Verify this product page before I buy."
-        ],
+        "defaultPrompt": ["Compare these two product links for the exact model, size and colour I need.","Check these retailer pages for UAE delivery, currency and return terms before I decide.","Do these links show the same fragrance concentration and bottle size?"],
         "brandColor": "#0B6B57",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -114,7 +110,7 @@
         "demo_recording_url": "https://www.astudio.agency/tools/review/verified-buy-link-demo.mp4"
       },
       "publication": {
-        "release_notes": "Initial public release with user-supplied exact URL intake, explicit market confirmation, fail-closed source-rights and robots checks, evidence comparison, immediate candidate recheck, SSRF-safe retrieval and 30-minute encrypted report expiry."
+        "release_notes": "Checks now start with variant mismatches such as size or concentration, show item price, shipping, currency and returns separately, and mark the delivered total unknown when a cost is missing. Starter prompts are more specific."
       }
     }
   }

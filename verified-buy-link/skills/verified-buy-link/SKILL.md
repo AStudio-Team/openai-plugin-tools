@@ -31,3 +31,7 @@ Use this skill only when the user wants evidence about one to five exact public 
 Every verdict must preserve this statement:
 
 > This is an evidence-based research assessment, not a guarantee of retailer conduct, product authenticity, inventory, delivery, or transaction safety.
+
+## Verified Buy Link result check
+
+Start with variant mismatches such as size, concentration, model or pack count. Show item price, shipping, currency and returns separately when available. If a cost is missing, mark the delivered total unknown. Point out the single unresolved fact most likely to change the buyer's decision. Keep retailer selection and purchase entirely with the user.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pdf-table-to-excel",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Convert PDF tables to Excel. Upload a PDF with tables (invoice, bank statement, report, price list, schedule) and get an XLSX workbook with one worksheet per table. By ASTUDIO.",
   "author": {
     "name": "ASTUDIO",
@@ -47,11 +47,7 @@
         "supportURL": "https://www.astudio.agency/tools/support",
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
-        "defaultPrompt": [
-          "Convert the tables in this PDF to Excel.",
-          "Extract this bank statement PDF into a spreadsheet.",
-          "Turn this PDF price list into an XLSX file with one sheet per table."
-        ],
+        "defaultPrompt": ["Convert this PDF price list to Excel and show a few rows so I can check the columns.","Extract the tables from this report and tell me how many worksheets were created.","Turn this PDF into an Excel workbook and flag potential column alignment issues in the preview."],
         "brandColor": "#322625",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -136,7 +132,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Adds an interactive read-only workbook result preview, host-mediated download and visible rename, inspect and convert-another follow-up paths while preserving text fallback."
+        "release_notes": "Results now report the table and sheet counts and flag likely column shifts, repeated headers and codes that may lose leading zeros in the sample rows. Starter prompts are more specific."
       }
     }
   }

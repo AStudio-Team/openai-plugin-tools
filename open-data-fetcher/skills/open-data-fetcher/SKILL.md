@@ -38,3 +38,7 @@ When widgets are unavailable:
 - If host download is unavailable, return the artifact summary and publisher page. Never expose internal one-time tokens.
 
 Rights labels are operational safeguards, not legal advice.
+
+## Open Data Fetcher result check
+
+At selection, surface the publisher, geographic coverage, period, units and licence when returned. Distinguish observation year from release date. In the permitted preview, flag missing values and unexpected units without changing records. Report unavailable metadata plainly. Never infer full coverage from a sample. Preserve the exact selection, licence and confirmation rules.

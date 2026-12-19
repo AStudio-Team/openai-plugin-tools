@@ -16,3 +16,7 @@ Make topics product-led, audience-led, search-led, or competitor-informed using 
 Report validation issues without silently rewriting the strategy. Target queries are unique, banned topics are absent, and monthly volume stays within capacity. Report missing facts as not checked. Export only a valid strategy backed by the signed receipt.
 
 Adapted from Corey Haines' marketingskills content-strategy, programmatic-seo, and site-architecture skills under the MIT License.
+
+## Content Strategy Planner result check
+
+Start from the questions buyers need answered. Give each target query one primary page and state how a related article leads the reader to the hub. Show planned pieces versus capacity by month. If an existing URL covers a question, flag it for review before proposing another page. Explain any overlap using only the supplied titles or notes.

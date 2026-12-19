@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ad-creative-lab",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Write and compare ad copy for Meta (Facebook, Instagram), Google, LinkedIn, TikTok and X from a campaign brief you approve: three to five concepts, character-limit checks, CSV or Markdown export. Text only, nothing is published. By ASTUDIO.",
   "author": {
     "name": "ASTUDIO",
@@ -46,11 +46,7 @@
         "supportURL": "https://www.astudio.agency/tools/support",
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
-        "defaultPrompt": [
-          "Write ad copy options for my Instagram campaign from a brief.",
-          "Give me Google Ads headline and description ideas for this product.",
-          "Check this ad copy against Meta and LinkedIn length limits."
-        ],
+        "defaultPrompt": ["Compare three Instagram ad angles for a new fragrance using my product brief.","Turn these approved benefits into three search ad concepts and check the text lengths.","Give me three LinkedIn ad concepts for this event and explain the audience insight behind each."],
         "brandColor": "#CC4A2C",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -115,7 +111,7 @@
         "demo_recording_url": "https://www.astudio.agency/tools/review/ad-creative-lab-demo.mp4"
       },
       "publication": {
-        "release_notes": "Initial public text-only human-controlled creative workflow with signed approval, deterministic validation and local export."
+        "release_notes": "Each ad concept now gives a different reason to act, tied to a fact you supplied. Text length problems are shown beside the affected line. Starter prompts are more specific."
       }
     }
   }

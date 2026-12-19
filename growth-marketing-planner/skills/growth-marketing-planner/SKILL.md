@@ -80,3 +80,7 @@ No critical decision may exist only in a widget.
 Process only intentionally submitted fields in request memory. Do not persist briefs, strategies, or exports. Do not use cookies, browser storage, fingerprinting, or analytics. Application logs may include only tool name, success or error category, latency, aggregate request and response size, and validation error code.
 
 Methodology is adapted from Marketing Skills for AI Agents by Corey Haines under the MIT License. No endorsement is implied.
+
+## Growth Marketing Planner result check
+
+After brief approval, compare the three options on the same objective, resources, channel constraints and evidence. State what each option would leave out. After selection, lead with the first week's action, owner and success signal. Separate a target supplied by the user from any estimate. Use milestones that can be checked without account access.

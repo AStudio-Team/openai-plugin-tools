@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "social-content-planner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan weekly social posts and write platform-ready post text. It never posts, schedules, connects to accounts, or promises reach or engagement.",
   "author": {
     "name": "ASTUDIO",
@@ -41,11 +41,7 @@
         "supportURL": "https://www.astudio.agency/tools/support",
         "privacyPolicyURL": "https://www.astudio.agency/tools/privacy",
         "termsOfServiceURL": "https://www.astudio.agency/tools/terms",
-        "defaultPrompt": [
-          "Plan four weeks of LinkedIn posts for my brand.",
-          "Write Instagram captions around my content pillars.",
-          "Create a weekly TikTok and YouTube Shorts content calendar."
-        ],
+        "defaultPrompt": ["Plan four weeks of LinkedIn posts for a team that can produce two posts a week.","Adapt this campaign idea for Instagram and LinkedIn with a different opening for each.","Build a weekly calendar using only the images and video clips we already have."],
         "brandColor": "#12694f",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
@@ -110,7 +106,7 @@
         "demo_recording_url": "https://www.astudio.agency/tools/review/social-content-planner-demo.mp4"
       },
       "publication": {
-        "release_notes": "Initial Social Content Planner release with a guided brief, explicit signed approval, complete weekly calendar validation, visible revisions, and CSV and Markdown export."
+        "release_notes": "Plans now respect your posting rate and available assets, and show the format, opening idea, asset and wanted response for each item. Starter prompts are more specific."
       }
     }
   }

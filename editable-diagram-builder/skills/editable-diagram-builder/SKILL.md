@@ -28,3 +28,7 @@ license: MIT
 ## Compatibility wording
 
 Use `.excalidraw` only as factual file-format compatibility wording. State that the product is independent and is not endorsed by the Excalidraw project. Do not describe it as official.
+
+## Editable Diagram Builder result check
+
+Preserve the user's exact labels for systems and roles. Before export, trace one ordinary route and any supplied failure route through the preview. Check that decisions have labelled exits, every arrow points the right way, and retries have a defined destination. Ask about an ambiguous handoff instead of inventing a system.

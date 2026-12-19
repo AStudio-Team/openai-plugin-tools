@@ -101,3 +101,7 @@ Before returning the copy:
 - Confirm that every product claim, cultural reference, historical statement and market-specific expression came from the user or a cited reliable source.
 - Check every supplied name, price, date, percentage, quantity, unit, URL and legal qualifier against the source.
 - Confirm the final line is memorable rather than merely correct.
+
+## GCC Arabic Writer result check
+
+Check the occasion and the reader before choosing the register. Preserve supplied Arabic titles, brand spellings, product codes, prices, units, and dates exactly where requested. For a regional campaign, identify wording that only works in one market when the user asks for a review. For final copy alone, return clean Arabic ready to paste.
